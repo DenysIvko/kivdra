@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk-Latn">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Privit Stasyan 👋</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#163bdf;color:#fffdf4;font-family:Arial,sans-serif;display:grid;place-items:center;min-height:100vh;min-height:100svh;text-align:center;padding:5vmin}
+main{width:100%}
+h1{font-size:min(11.5vw,15vh);letter-spacing:-.078em;line-height:1;margin:0}
+small{display:block;font-size:.42em;letter-spacing:-.045em;font-weight:500;line-height:1.55}
+strong{position:relative;display:inline-block;font-size:min(10vw,12vh);letter-spacing:-.065em;color:#ffdf36;margin-top:.6em;transform:rotate(-4deg)}
+strong svg{position:absolute;top:93%;left:0;width:100%}
+button{background:none;border:none;padding:0;cursor:pointer;width:min(34vw,23vh);margin-bottom:3vh;transform:rotate(12deg);transition:transform .25s}
+button:hover{transform:rotate(-8deg) scale(1.05)}
+button svg{display:block;filter:drop-shadow(0 6px 0 #09268d)}
+button:focus-visible{outline:3px dashed white;outline-offset:6px;border-radius:50%}
+</style>
+<main>
+<button aria-label="Конфеті"><svg aria-hidden="true" viewBox="0 0 160 160"><circle cx="80" cy="80" r="75" fill="#ffdf36" stroke="#fffdf4" stroke-width="8"/><ellipse cx="57" cy="61" rx="8" ry="17" fill="#121522"/><path d="M92 65Q104 48 116 62M37 89C53 140 109 137 124 89M31 92L43 86M118 86L130 92" fill="none" stroke="#121522" stroke-width="8" stroke-linecap="round"/></svg></button>
+<h1>Privit Stasyan, <small>dyvy yaki domen kupiw</small></h1>
+<strong>kivdra.com<svg viewBox="0 0 400 30" aria-hidden="true"><path fill="#ffdf36" d="M0 19Q160 -7 394 9Q405 12 390 15Q210 9 23 29Z"/></svg></strong>
+</main>
+<script>
+document.querySelector('button').onclick=()=>{
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ for(let i=0;i<60;i++){
+ const p=document.createElement('i')
+ p.style.cssText='position:fixed;pointer-events:none;left:50%;top:30%;width:9px;height:15px;background:'+['#ffdf36','#ff89b7','#fff','#68fcd7'][i%4]
+ document.body.append(p)
+ const x=Math.random()*100-50
+ p.animate([{transform:'scale(0)'},{transform:'translate('+x+'vw,-'+Math.random()*30+'vh) rotate(200deg)',offset:.32},{transform:'translate('+x+'vw,75vh) rotate(820deg)',opacity:0}],1100+Math.random()*850).onfinish=()=>p.remove()
+ }
+}
+</script>
+</html>
