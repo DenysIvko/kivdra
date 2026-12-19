@@ -191,6 +191,7 @@ small { color: #666662; font-size: .9rem }
   .play { font-size: .94rem; padding: 11px 16px }
   .projects { grid-auto-rows: 1fr; gap: 16px }
   .projects .card { display: grid; grid-template-columns: 34% 1fr; border-radius: 19px }
+  .projects h2 { font-size: clamp(1.25rem, 6vw, 1.75rem) }
   .projects .details { gap: 7px; padding: 18px 16px }
   .projects .cover { display: grid; place-items: center }
   .projects .cover img { width: 130%; max-height: 100%; object-fit: cover }

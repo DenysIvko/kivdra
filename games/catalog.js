@@ -8,6 +8,8 @@ if (ukrainian) {
   document.querySelectorAll('[data-uk]').forEach(node => {
     node.textContent = node.dataset.uk;
   });
+  const description = document.querySelector('meta[name="description"]');
+  if (description?.dataset.ukContent) description.content = description.dataset.ukContent;
   nav.setAttribute('aria-label', 'Мова');
   wink.setAttribute('aria-label', 'Конфеті');
 }
