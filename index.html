@@ -5,15 +5,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kivdra - AI, VPN, Games &amp; Triki Dial</title>
   <meta name="description" content="Explore Agent Sessions for coding agents, Waypoint VPN, browser games and Triki Dial for the Żabka controller.">
-  <link rel="canonical" href="https://kivdra.com/">
   <link rel="icon" href="games/mark.svg">
-  <link rel="stylesheet" href="games/catalog.css">
+  <link rel="stylesheet" href="games/catalog.css?v=2">
   <script defer src="games/catalog.js"></script>
+  <link rel="canonical" href="https://kivdra.com/">
+  <link rel="alternate" type="text/markdown" href="https://kivdra.com/index.md">
+  <link rel="describedby" href="https://kivdra.com/llms.txt">
+  <link rel="author" href="https://kivdra.com/about/">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="google-site-verification" content="sUHpQUgZLGStZDCV8jgH7BXXIJeqGh6jTPoGWud46AY">
+  <meta property="og:site_name" content="Kivdra">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kivdra.com/">
+  <meta property="og:title" content="Kivdra - AI, VPN, Games &amp; Triki Dial">
+  <meta property="og:description" content="Explore Agent Sessions for coding agents, Waypoint VPN, browser games and Triki Dial for the Żabka controller.">
+  <meta property="og:image" content="https://kivdra.com/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Kivdra by Denys Ivko">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kivdra - AI, VPN, Games &amp; Triki Dial">
+  <meta name="twitter:description" content="Explore Agent Sessions for coding agents, Waypoint VPN, browser games and Triki Dial for the Żabka controller.">
+  <meta name="twitter:image" content="https://kivdra.com/share.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Kivdra - AI, VPN, Games & Triki Dial",
+    "url": "https://kivdra.com/",
+    "description": "Explore Agent Sessions for coding agents, Waypoint VPN, browser games and Triki Dial for the Żabka controller.",
+    "image": "https://kivdra.com/share.jpg",
+    "inLanguage": "en",
+    "author": {
+      "@type": "Person",
+      "name": "Denys Ivko",
+      "url": "https://kivdra.com/about/",
+      "sameAs": "https://www.linkedin.com/in/ivkodenis92/"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Agent Sessions",
+          "url": "https://ai.kivdra.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Waypoint VPN",
+          "url": "https://vpn.kivdra.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Kivdra Games",
+          "url": "https://games.kivdra.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Triki Dial",
+          "url": "https://triki.kivdra.com/"
+        }
+      ]
+    }
+  }
+  </script>
+  <script defer src="/games/analytics.js"></script>
 </head>
 <body>
   <header>
     <div class="brand"><img src="games/mark.svg" width="36" height="36" alt="">Kivdra</div>
-    <a class="about-link" href="https://kivdra.com/about/" data-catalog data-uk="Про мене">About</a>
+    <a data-event="visit_about" class="about-link" href="https://kivdra.com/about/" data-catalog data-uk="Про мене">About</a>
     <nav hidden aria-label="Language">
       <a href="?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
       <a href="?lang=uk" lang="uk" hreflang="uk" aria-label="Українська">УКР</a>
@@ -28,7 +94,7 @@
       </button>
     </div>
     <div class="catalog projects">
-      <a class="card" href="https://ai.kivdra.com/">
+      <a class="card" data-event="visit_ai" href="https://ai.kivdra.com/">
         <div class="cover ai"><img src="assets/ai.webp" width="900" height="600" alt=""></div>
         <div class="details">
           <h2>AI</h2>
@@ -36,7 +102,7 @@
           <p data-uk="Стежте за роботою ШІ-агентів в одному вікні Agent Sessions.">Track your coding agents in one place with Agent Sessions.</p>
         </div>
       </a>
-      <a class="card" href="https://vpn.kivdra.com/">
+      <a class="card" data-event="visit_vpn" href="https://vpn.kivdra.com/">
         <div class="cover vpn"><img src="assets/vpn.webp" width="900" height="600" alt=""></div>
         <div class="details">
           <h2>VPN</h2>
@@ -44,7 +110,7 @@
           <p data-uk="Виберіть країну та підключіться через Waypoint VPN.">Pick a country and connect with Waypoint, your personal VPN.</p>
         </div>
       </a>
-      <a class="card" data-catalog href="https://games.kivdra.com/">
+      <a class="card" data-catalog data-event="visit_games" href="https://games.kivdra.com/">
         <div class="cover controller"><img src="assets/games.webp" width="900" height="600" alt=""></div>
         <div class="details">
           <h2 data-uk="Ігри">Games</h2>
@@ -52,7 +118,7 @@
           <p data-uk="Грайте в Crown Divide та Бактерію просто в браузері.">Play Crown Divide and Bacteria right in your browser.</p>
         </div>
       </a>
-      <a class="card" href="https://triki.kivdra.com/">
+      <a class="card" data-event="visit_triki" href="https://triki.kivdra.com/">
         <div class="cover triki"><img src="https://triki.kivdra.com/controller.svg" width="640" height="580" alt=""></div>
         <div class="details">
           <h2>Triki Dial</h2>
@@ -65,7 +131,12 @@
 
   <footer>
     <small>© 2026 Kivdra</small>
+    <button type="button" id="kv-settings" hidden data-uk="Приватність">Privacy settings</button>
     <span class="motif" aria-hidden="true"></span>
   </footer>
+  <aside id="kv-choice" hidden>
+    <p><span data-uk="Дозволити Google Analytics використовувати файли cookie для підрахунку переглядів і кліків? Вибір зберігається 180 днів. Змінити його можна внизу сторінки.">Allow Google Analytics cookies for page views and link clicks on this site? We remember your choice for 180 days. Change it in the footer anytime.</span> <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" data-uk="Докладніше">How Google uses data</a></p>
+    <div><button type="button" id="kv-reject" data-uk="Відмовитися">Decline</button><button type="button" id="kv-accept" data-uk="Дозволити">Allow</button></div>
+  </aside>
 </body>
 </html>

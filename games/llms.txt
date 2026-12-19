@@ -1,0 +1,8 @@
+# Kivdra Games
+
+> A browser game catalog by Denys Ivko featuring Crown Divide and Bacteria.
+
+## Play
+- [Game catalog](https://games.kivdra.com/): Official launch links for both games.
+- [Game guide](https://games.kivdra.com/index.md): What to choose and how to start.
+- [Developer and contact](https://kivdra.com/about/)

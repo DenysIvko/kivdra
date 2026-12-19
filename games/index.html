@@ -5,15 +5,69 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kivdra Games - Crown Divide &amp; Bacteria</title>
   <meta name="description" content="Play Crown Divide and Bacteria in your browser. Defend your castle or grow a colony, solo or with friends.">
-  <link rel="canonical" href="https://games.kivdra.com/">
   <link rel="icon" href="mark.svg">
-  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="catalog.css?v=2">
   <script defer src="catalog.js"></script>
+  <link rel="canonical" href="https://games.kivdra.com/">
+  <link rel="alternate" type="text/markdown" href="https://games.kivdra.com/index.md">
+  <link rel="describedby" href="https://games.kivdra.com/llms.txt">
+  <link rel="author" href="https://kivdra.com/about/">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="google-site-verification" content="sUHpQUgZLGStZDCV8jgH7BXXIJeqGh6jTPoGWud46AY">
+  <meta property="og:site_name" content="Kivdra Games">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://games.kivdra.com/">
+  <meta property="og:title" content="Kivdra Games - Crown Divide &amp; Bacteria">
+  <meta property="og:description" content="Play Crown Divide and Bacteria in your browser. Defend your castle or grow a colony, solo or with friends.">
+  <meta property="og:image" content="https://games.kivdra.com/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Kivdra Games by Denys Ivko">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kivdra Games - Crown Divide &amp; Bacteria">
+  <meta name="twitter:description" content="Play Crown Divide and Bacteria in your browser. Defend your castle or grow a colony, solo or with friends.">
+  <meta name="twitter:image" content="https://games.kivdra.com/share.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Kivdra Games - Crown Divide & Bacteria",
+    "url": "https://games.kivdra.com/",
+    "description": "Play Crown Divide and Bacteria in your browser. Defend your castle or grow a colony, solo or with friends.",
+    "image": "https://games.kivdra.com/share.jpg",
+    "inLanguage": "en",
+    "author": {
+      "@type": "Person",
+      "name": "Denys Ivko",
+      "url": "https://kivdra.com/about/",
+      "sameAs": "https://www.linkedin.com/in/ivkodenis92/"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Crown Divide",
+          "url": "https://51.20.197.237/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bacteria",
+          "url": "https://bacteria.16-192-143-196.sslip.io/"
+        }
+      ]
+    }
+  }
+  </script>
+  <script defer src="analytics.js"></script>
 </head>
 <body>
   <header>
     <a class="brand" data-catalog href="https://kivdra.com/"><img src="mark.svg" width="36" height="36" alt="">Kivdra</a>
-    <a class="about-link" href="https://kivdra.com/about/" data-catalog data-uk="Про мене">About</a>
+    <a data-event="visit_about" class="about-link" href="https://kivdra.com/about/" data-catalog data-uk="Про мене">About</a>
     <nav hidden aria-label="Language">
       <a href="?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
       <a href="?lang=uk" lang="uk" hreflang="uk" aria-label="Українська">УКР</a>
@@ -28,7 +82,7 @@
       </button>
     </div>
     <div class="catalog games">
-      <a class="card" href="https://51.20.197.237/">
+      <a class="card" data-event="play_crown_divide" href="https://51.20.197.237/">
         <div class="cover"><img src="crown-divide.webp" width="1280" height="720" alt=""></div>
         <div class="details">
           <h2>Crown Divide</h2>
@@ -36,7 +90,7 @@
           <p data-uk="Збирайте золото й ведіть військо на штурм ворожого замку.">Gather gold and lead your army to destroy the rival castle.</p>
         </div>
       </a>
-      <a class="card" href="https://bacteria.16-192-143-196.sslip.io/">
+      <a class="card" data-event="play_bacteria" href="https://bacteria.16-192-143-196.sslip.io/">
         <div class="cover"><img src="bacteria.webp" width="1280" height="720" alt=""></div>
         <div class="details">
           <h2 data-uk="Бактерія">Bacteria</h2>
@@ -49,7 +103,12 @@
 
   <footer>
     <small>© 2026 Kivdra</small>
+    <button type="button" id="kv-settings" hidden data-uk="Приватність">Privacy settings</button>
     <a class="back" data-catalog href="https://kivdra.com/" data-uk="Усі проєкти">All projects</a>
   </footer>
+  <aside id="kv-choice" hidden>
+    <p><span data-uk="Дозволити Google Analytics використовувати файли cookie для підрахунку переглядів і кліків? Вибір зберігається 180 днів. Змінити його можна внизу сторінки.">Allow Google Analytics cookies for page views and link clicks on this site? We remember your choice for 180 days. Change it in the footer anytime.</span> <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" data-uk="Докладніше">How Google uses data</a></p>
+    <div><button type="button" id="kv-reject" data-uk="Відмовитися">Decline</button><button type="button" id="kv-accept" data-uk="Дозволити">Allow</button></div>
+  </aside>
 </body>
 </html>
