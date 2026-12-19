@@ -1,21 +1,24 @@
 const choice = new URLSearchParams(location.search).get('lang');
-const ukrainian = choice === 'uk' || (!choice && navigator.language.startsWith('uk'));
+const languages = ['en', 'pl', 'uk'];
+const preferred = choice || navigator.language.split('-')[0];
+const language = languages.includes(preferred) ? preferred : 'en';
 const nav = document.querySelector('nav');
 const wink = document.querySelector('.wink');
 
-if (ukrainian) {
-  document.documentElement.lang = 'uk';
-  document.querySelectorAll('[data-uk]').forEach(node => {
-    node.textContent = node.dataset.uk;
+if (language !== 'en') {
+  document.documentElement.lang = language;
+  document.querySelectorAll('[data-' + language + ']').forEach(node => {
+    node.textContent = node.dataset[language];
   });
-  nav.setAttribute('aria-label', 'Мова');
-  wink.setAttribute('aria-label', 'Конфеті');
+  const description = document.querySelector('meta[name="description"]');
+  if (language === 'pl') description.content = description.dataset.plDescription;
+  nav.setAttribute('aria-label', language === 'pl' ? 'Język' : 'Мова');
+  wink.setAttribute('aria-label', language === 'pl' ? 'Konfetti' : 'Конфеті');
 }
 
-const language = document.documentElement.lang;
-nav.querySelector(`[hreflang="${language}"]`).setAttribute('aria-current', 'page');
+nav.querySelector('[hreflang="' + language + '"]').setAttribute('aria-current', 'page');
 nav.hidden = false;
-if (choice === 'en' || choice === 'uk') {
+if (languages.includes(choice)) {
   document.querySelectorAll('[data-catalog]').forEach(link => {
     link.search = '?lang=' + language;
   });

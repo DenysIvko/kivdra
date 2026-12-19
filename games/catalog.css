@@ -249,3 +249,20 @@ small { color: #666662; font-size: .9rem }
   .projects .cover img { object-fit: cover }
   .projects .triki img { object-fit: contain }
 }
+
+@media (max-width: 460px) {
+  header .brand { font-size: 1.3rem }
+  .about-link { font-size: .88rem; margin-right: 8px; white-space: nowrap }
+  nav a { padding-inline: 8px }
+}
+@media (max-width: 365px) {
+  header .brand img { width: 23px; height: 23px }
+  header .brand { gap: 3px; font-size: 1.17rem }
+  nav a { font-size: .75rem; padding-inline: 6px }
+  .contact { font-size: .9rem; gap: 6px; padding-left: 14px }
+}
+:lang(pl) .about .heading { font-size: clamp(1.64rem, 7.3vw, 5rem) }
+:lang(pl) .games .play { padding-inline: 14px }
+@media (max-width: 700px) {
+  :lang(pl) .heading { font-size: 7.4vw }
+}
