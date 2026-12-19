@@ -1,0 +1,13 @@
+# Kivdra
+
+> Denys Ivko's directory of desktop software, a VPN service and browser games.
+
+## Directory
+- [Kivdra projects](https://kivdra.com/index.md): Which project to use and where to find it.
+- [About Denys Ivko](https://kivdra.com/about/index.md): Developer profile and contact.
+
+## Official project pages
+- [Agent Sessions](https://ai.kivdra.com/): A desktop tray and dashboard for local coding agents.
+- [Waypoint VPN](https://vpn.kivdra.com/): Downloads, supported devices, access and relay limitations.
+- [Kivdra Games](https://games.kivdra.com/): Play Crown Divide and Bacteria in the browser.
+- [Triki Dial](https://triki.kivdra.com/): Polish instructions and downloads for using the Żabka Triki controller with macOS or Windows.
