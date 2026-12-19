@@ -230,3 +230,22 @@ small { color: #666662; font-size: .9rem }
   nav a { padding-inline: 8px }
   .about .heading { font-size: 8.8vw }
 }
+
+.triki { background: #c9abff; display: grid; place-items: center }
+.projects .triki img { width: 100%; height: 100%; object-fit: contain; padding: 5%; filter: drop-shadow(0 7px 4px #38156a44) }
+@media (min-width: 701px) {
+  .projects .cover { aspect-ratio: 3 / 2 }
+  .projects .cover img { height: 100% }
+  .projects .triki img { position: absolute; inset: 0; padding: 6% }
+  .projects .triki { position: relative }
+  .projects { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+  .projects .details { padding: clamp(16px, 1.6vw, 21px) }
+  .projects h2 { font-size: clamp(1.6rem, 2.45vw, 2rem) }
+  .projects .arrow { width: 36px; height: 36px }
+}
+@media (min-width: 701px) and (max-width: 960px) {
+  .projects { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .projects .cover { aspect-ratio: 2 / 1 }
+  .projects .cover img { object-fit: cover }
+  .projects .triki img { object-fit: contain }
+}
